@@ -54,6 +54,7 @@ The dataset contains information used to examine sales, orders, products, discou
 | Power Query | Data transformation |
 | DAX | Measures and business calculations |
 
+
 ## Dashboard Preview
 
 ### 1. Profit Crisis Dashboard
@@ -62,11 +63,11 @@ The dataset contains information used to examine sales, orders, products, discou
 
 Examines overall profitability, loss-making orders and monthly loss-rate trends.
 
-### 2. Discount Impact Analysis
+### 2. Product Analysis
 
-![Discount Impact Analysis](dashboard-screenshots/02-discount-impact-analysis.png)
+![Product Analysis](dashboard-screenshots/02-product-analysis.png)
 
-Investigates the relationship between discount levels and profitability.
+Identifies product sub-categories with strong profits and significant losses.
 
 ### 3. Regional Breakdown
 
@@ -74,11 +75,12 @@ Investigates the relationship between discount levels and profitability.
 
 Compares regional profitability and highlights areas requiring management attention.
 
-### 4. Product Analysis
+### 4. Discount Impact Analysis
 
-![Product Analysis](dashboard-screenshots/04-product-analysis.png)
+![Discount Impact Analysis](dashboard-screenshots/04-discount-analysis.png)
 
-Identifies product sub-categories with strong profits and significant losses.
+Investigates the relationship between discount levels and profitability.
+
 
 ## Key Findings
 
