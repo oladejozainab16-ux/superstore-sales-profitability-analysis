@@ -55,6 +55,29 @@ The dataset contains information used to examine sales, orders, products, discou
 | DAX | Measures and business calculations |
 
 
+## Analytical Methodology
+
+### 1. Data Preparation
+- Worked with the cleaned Superstore dataset in Microsoft Excel.
+- Reviewed the dataset structure and prepared the data for analysis.
+- Organised relevant fields for business performance analysis.
+
+### 2. Data Analysis
+- Examined sales and profit performance.
+- Compared profitability across product sub-categories and regions.
+- Evaluated discount levels and their relationship with profit.
+- Identified loss-making orders and areas requiring further investigation.
+
+### 3. Dashboard Development
+- Developed interactive Power BI dashboards.
+- Used KPI cards, charts, tables and slicers to explore performance.
+- Presented findings and recommendations through visual storytelling.
+
+### 4. Business Interpretation
+- Interpreted the results to identify profitability challenges.
+- Developed recommendations around discount controls, product pricing and regional performance.
+
+
 ## Dashboard Preview
 
 ### 1. Profit Crisis Dashboard
