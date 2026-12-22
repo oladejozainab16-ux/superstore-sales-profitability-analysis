@@ -154,9 +154,8 @@ Consequently, the reported results for high-discount transactions are provisiona
 
 The dashboard estimates a potential profit recovery opportunity of approximately $814,682 from a proposed discount-control scenario.
 
-This is a modelled estimate, not realised savings or a guaranteed business outcome. Its assumptions should be validated before implementation.
+This is a dashboard-generated estimate, not realised savings or a guaranteed business outcome. It has not been independently validated because of the identified inconsistency between the discount and discount_bin fields. Its assumptions should be verified before the scenario is used for business decisions.
 
-The estimated profit recovery opportunity of approximately $814,682 is a dashboard-generated scenario. It has not been independently validated because of the identified discount-field inconsistency. It should not be interpreted as realised savings or a guaranteed outcome.
 
 
 ## Project Files
