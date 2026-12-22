@@ -108,11 +108,15 @@ Identifies product sub-categories with strong profits and significant losses.
 
 Compares regional profitability and highlights areas requiring management attention.
 
-### 4. Discount Impact Analysis
 
-![Discount Impact Analysis](dashboard-screenshots/04-discount-analysis.png)
+### Discount Impact
 
-Investigates the relationship between discount levels and profitability.
+The dashboard includes an analysis of discount categories and their relationship with profitability.
+
+However, during data validation, inconsistencies were identified between the `discount` and `discount_bin` fields.
+
+Consequently, the reported results for high-discount transactions are provisional and require further verification before they can support definitive business decisions.
+
 
 
 ## Key Findings
@@ -151,6 +155,9 @@ Investigates the relationship between discount levels and profitability.
 The dashboard estimates a potential profit recovery opportunity of approximately $814,682 from a proposed discount-control scenario.
 
 This is a modelled estimate, not realised savings or a guaranteed business outcome. Its assumptions should be validated before implementation.
+
+The estimated profit recovery opportunity of approximately $814,682 is a dashboard-generated scenario. It has not been independently validated because of the identified discount-field inconsistency. It should not be interpreted as realised savings or a guaranteed outcome.
+
 
 ## Project Files
 
