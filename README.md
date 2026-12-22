@@ -34,16 +34,26 @@ The analysis investigates:
 4. Compare profitability across regions.
 5. Develop evidence-based business recommendations.
 
+
 ## Dataset Overview
 
-- Records analysed: Approximately 51,290
+- Records analysed: 51,290
 - Columns: 29
 - Format: Excel workbook
-- Data preparation: Cleaned dataset prepared in Microsoft Excel.
+- Dataset status: Pre-cleaned dataset obtained from an external source.
+- Data source: Original download source is currently undocumented.
 
-The dataset contains information used to examine sales, orders, products, discounts, regions and profitability.
+The dataset contains information on orders, customers, products, sales, discounts, profit and regional performance.
+
+A data-quality assessment was conducted as part of this project to examine the consistency of relevant analytical fields.
 
 **Dataset:** [View cleaned dataset](data/superstore_cleaned.xlsx)
+
+## Data Quality Considerations
+
+During validation, an inconsistency was identified between the `discount` and `discount_bin` fields.
+
+The original source file for this 51,290-record dataset was unavailable for comparison. Therefore, discount-related classifications require further verification before being treated as definitive.
 
 ## Tools & Technologies
 
